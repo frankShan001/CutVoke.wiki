@@ -12,7 +12,7 @@ No. There is no built-in LLM and no video-generation model. You bring footage (a
 
 ## Do I need an Instagram account, or any account, to edit?
 
-No. Basic local import, editing, preview, and MP4 export need no account. Optional external AI clients (Claude, Codex, Cursor, and so on) have their own sign-in requirements. See [CutVoke vs Instagram Edits MCP](CutVoke-vs-Instagram-Edits-MCP).
+No. Basic local import, editing, preview, and MP4 export need no account. Optional external AI clients (Claude, Codex, Cursor, and so on) have their own sign-in requirements. See [CutVoke vs Instagram Edits MCP](https://github.com/frankShan001/CutVoke/wiki/CutVoke%E2%80%90vs%E2%80%90Instagram%E2%80%90Edits%E2%80%90MCP).
 
 ## Which platforms are supported?
 
@@ -28,7 +28,7 @@ Local editing, preview, and export run on your computer. The editor does not pho
 
 ## How do I connect Claude?
 
-Launch CutVoke once, copy `profile/mcp-config.json` from the data folder, and add that `cutvoke` entry to Claude Code or Claude Desktop. Step by step: [Quick Start with Claude](Quick-Start-with-Claude).
+Launch CutVoke once, copy `profile/mcp-config.json` from the data folder, and add that `cutvoke` entry to Claude Code or Claude Desktop. Step by step: [Quick Start with Claude](https://github.com/frankShan001/CutVoke/wiki/Quick%E2%80%90Start%E2%80%90with%E2%80%90Claude).
 
 ## The agent can't see the project I have open.
 
@@ -38,7 +38,7 @@ The MCP `--data` path must be the same `projects.sqlite` the desktop app uses. C
 
 `edit_lock` is a project-wide lease so a group of agent writes does not collide with human writes. TTL is clamped to 5–300 seconds; nothing auto-renews. While the lease is live, human writes get `EDIT_LOCKED`, but you can still view the timeline. If the agent stops, the lease expires on its own (at most a few minutes).
 
-There is **no** editor button yet to break a live lease early. That take-over control is planned in [#26](https://github.com/frankShan001/CutVoke/issues/26); draft [PR #27](https://github.com/frankShan001/CutVoke/pull/27) is not merged. More in [How Agents Edit the Timeline](How-Agents-Edit-the-Timeline).
+There is **no** editor button yet to break a live lease early. That take-over control is planned in [#26](https://github.com/frankShan001/CutVoke/issues/26); draft [PR #27](https://github.com/frankShan001/CutVoke/pull/27) is not merged. More in [How Agents Edit the Timeline](https://github.com/frankShan001/CutVoke/wiki/How%E2%80%90Agents%E2%80%90Edit%E2%80%90the%E2%80%90Timeline).
 
 ## How does the agent review the picture — and can it hear the cut?
 
