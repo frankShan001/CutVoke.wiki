@@ -13,9 +13,9 @@ This is still an early prerelease. The Windows package is unsigned (SmartScreen 
 
 ## Wiki pages
 
-- [Quick Start with Claude](Quick-Start-with-Claude) — install the desktop app, connect Claude Desktop or Claude Code over MCP, and make a first edit
-- [How Agents Edit the Timeline](How-Agents-Edit-the-Timeline) — MCP tools, edit leases, preview frames, and export jobs
-- [CutVoke vs Instagram Edits MCP](CutVoke-vs-Instagram-Edits-MCP) — an honest comparison
+- [Quick Start with Claude](https://github.com/frankShan001/CutVoke/wiki/Quick%E2%80%90Start%E2%80%90with%E2%80%90Claude) — install the desktop app, connect Claude Desktop or Claude Code over MCP, and make a first edit
+- [How Agents Edit the Timeline](https://github.com/frankShan001/CutVoke/wiki/How%E2%80%90Agents%E2%80%90Edit%E2%80%90the%E2%80%90Timeline) — MCP tools, edit leases, preview frames, and export jobs
+- [CutVoke vs Instagram Edits MCP](https://github.com/frankShan001/CutVoke/wiki/CutVoke%E2%80%90vs%E2%80%90Instagram%E2%80%90Edits%E2%80%90MCP) — an honest comparison
 - [FAQ](FAQ) — answers to questions people have already asked, with issue links for planned work
 - [中文介绍](中文介绍) — a short Chinese overview you can reuse or link to
 
@@ -38,7 +38,7 @@ CutVoke does **not** ship a built-in LLM or a video-generation model. You bring 
 ## Start here
 
 1. Download the archive for your OS from [v0.3.5](https://github.com/frankShan001/CutVoke/releases/tag/v0.3.5). Packaged builds bundle the editor, the engine, and FFmpeg — no system Python, Node.js, or FFmpeg install is needed for basic editing.
-2. Launch the app once, then follow [Quick Start with Claude](Quick-Start-with-Claude).
+2. Launch the app once, then follow [Quick Start with Claude](https://github.com/frankShan001/CutVoke/wiki/Quick%E2%80%90Start%E2%80%90with%E2%80%90Claude).
 3. Ask the agent to work on a local folder of clips, review a few rendered frames, and leave you an editable timeline.
 
 Example prompt:
