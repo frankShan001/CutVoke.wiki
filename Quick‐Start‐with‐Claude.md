@@ -102,7 +102,7 @@ Keep the CutVoke editor open on the same project so you can watch the timeline c
 
 Automatic captions use an optional local speech model that downloads on first use ([Local ASR](https://github.com/frankShan001/CutVoke/blob/main/docs/user/LOCAL_ASR.md)). That model is not part of the basic install.
 
-For what the agent is doing under the hood — leases, frame review, export jobs — see [How Agents Edit the Timeline](How-Agents-Edit-the-Timeline).
+For what the agent is doing under the hood — leases, frame review, export jobs — see [How Agents Edit the Timeline](https://github.com/frankShan001/CutVoke/wiki/How%E2%80%90Agents%E2%80%90Edit%E2%80%90the%E2%80%90Timeline).
 
 ## Troubleshooting
 
