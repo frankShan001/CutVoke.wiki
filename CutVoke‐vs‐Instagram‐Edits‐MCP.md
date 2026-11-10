@@ -24,7 +24,7 @@ CutVoke's README states the Edits facts used above: *“Instagram's new Edits fo
 - You are on **Windows or Linux**, or on an **Intel Mac**.
 - You want to edit **without an Instagram account**.
 - You want an **open, inspectable** editor and effect recipes, and a project you can keep, clone, and pack (`project_package`) as a `.cutvokepack`.
-- You already work in Claude Code, Codex, or Cursor and want the agent to share a timeline you can correct by hand — leases, dry-run previews, revision checks, and rendered frame review are part of that contract. See [How Agents Edit the Timeline](How-Agents-Edit-the-Timeline).
+- You already work in Claude Code, Codex, or Cursor and want the agent to share a timeline you can correct by hand — leases, dry-run previews, revision checks, and rendered frame review are part of that contract. See [How Agents Edit the Timeline](https://github.com/frankShan001/CutVoke/wiki/How%E2%80%90Agents%E2%80%90Edit%E2%80%90the%E2%80%90Timeline).
 
 ## When Edits may be a better fit
 
@@ -38,7 +38,7 @@ CutVoke's README states the Edits facts used above: *“Instagram's new Edits fo
 - It is **not** a drop-in replacement for a mature human-first NLE such as DaVinci Resolve, Premiere, Kdenlive, or Shotcut. Those tools are older and more complete for many manual workflows. CutVoke is smaller, younger, and designed around a programmable shared project.
 - Packaged builds still have signing and notarization gaps, described in the [install guide](https://github.com/frankShan001/CutVoke/blob/main/docs/user/installation.md). Automated CI acceptance is not a substitute for trying it on your own machine.
 
-If you want to try CutVoke, start at [Quick Start with Claude](Quick-Start-with-Claude).
+If you want to try CutVoke, start at [Quick Start with Claude](https://github.com/frankShan001/CutVoke/wiki/Quick%E2%80%90Start%E2%80%90with%E2%80%90Claude).
 
 ---
 
